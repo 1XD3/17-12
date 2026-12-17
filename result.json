@@ -1,0 +1,38 @@
+{
+    "deals_count": {
+        "Apartment": {
+            "Active": 4,
+            "Completed": 4,
+            "Terminated": 0
+        },
+        "House": {
+            "Active": 1,
+            "Completed": 4,
+            "Terminated": 1
+        },
+        "Office": {
+            "Active": 2,
+            "Completed": 3,
+            "Terminated": 0
+        },
+        "Commercial": {
+            "Active": 1,
+            "Completed": 4,
+            "Terminated": 1
+        }
+    },
+    "top_agent": {
+        "agent_name": "Marty",
+        "total_sales": 1500000.0
+    },
+    "top_rental_client": {
+        "client_name": "Vince",
+        "total_rent": 54000.0
+    },
+    "average_price_per_sqm": {
+        "Apartment": 5416.67,
+        "House": 2312.87,
+        "Office": null,
+        "Commercial": 4800.0
+    }
+}
